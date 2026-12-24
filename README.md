@@ -16,7 +16,7 @@ Industrial equipment can develop faults long before it stops working. This proje
 
 The final system uses the same frozen routing policy on both cohorts. It achieved 97.8319% flat-ID ROC-AUC on 7,103 official-set recordings spanning six machine types. A separate raw-waveform replay matched the archived official scores exactly. The development cohort was used for validation; these are retrospective benchmark results, not a blind challenge submission or an operational deployment.
 
-[Aggregate benchmark evidence](results/aggregate_metrics.csv) · [Machine-type routing table](results/routing.csv) · [Selected source code](#technical-implementation) · [Other engineering and analytics projects](PROGRAMMING_PORTFOLIO.md)
+[Aggregate benchmark evidence](results/aggregate_metrics.csv) · [Machine-type routing table](results/routing.csv) · [Selected source code](#technical-implementation) · [Other engineering and analytics projects: actual source code](https://github.com/abrarzhn/engineering-programming-portfolio) · [Full coursework overview](PROGRAMMING_PORTFOLIO.md)
 
 ## Engineering approach
 
