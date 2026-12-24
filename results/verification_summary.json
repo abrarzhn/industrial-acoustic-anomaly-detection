@@ -1,0 +1,20 @@
+{
+  "all_wavs": 7103,
+  "ids": 18,
+  "csv_counts": {
+    "ToyCar": 1545,
+    "ToyConveyor": 1665,
+    "fan": 1342,
+    "pump": 777,
+    "slider": 834,
+    "valve": 940
+  },
+  "official_labels_read": false,
+  "max_absolute_difference_vs_archived": 0,
+  "old_rank_and_ties_restored": true,
+  "four_decimal_rounding_would_add_pair_ties": 40,
+  "score_zip_sha256": "3f1617c067f85acc6521a05f428e184b1088f318373bbec90eb37c133fd38166",
+  "score_zip_bytes": 94514,
+  "code_zip_sha256": "09249b44631f06ea1c68492e491b654a45a8d9c4d4d2ec25e41999a1979299f9",
+  "code_zip_bytes": 1594751447
+}

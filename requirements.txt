@@ -1,0 +1,4 @@
+# Dependencies for the portable CPU scoring and evaluation checks.
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4

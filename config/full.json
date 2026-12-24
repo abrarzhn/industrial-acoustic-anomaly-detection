@@ -1,0 +1,29 @@
+{
+  "seed": 42,
+  "types": [
+    "ToyCar",
+    "ToyConveyor",
+    "fan",
+    "pump",
+    "slider",
+    "valve"
+  ],
+  "normal_clips_per_id": 160,
+  "sample_rate": 16000,
+  "clip_samples": 160000,
+  "n_fft": 512,
+  "hop": 160,
+  "n_mels": 64,
+  "window_frames": 101,
+  "target_frames": 16,
+  "guard_frames": 3,
+  "stride_frames": 16,
+  "channels": 32,
+  "embedding_dims": 16,
+  "epochs": 10,
+  "blocks_per_epoch": 50000,
+  "batch_size": 256,
+  "learning_rate": 0.001,
+  "max_seconds": 3000,
+  "validation_patience": 3
+}

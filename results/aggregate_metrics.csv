@@ -1,0 +1,7 @@
+system,cohort,role,n_ids,flat_id_auc_pct,flat_id_pauc_pct,six_type_auc_pct,six_type_pauc_pct
+Primary frozen router,development,optimized validation,23,99.1223,96.7142,99.0256,96.4147
+Primary frozen router,official,archived historical evaluation verified by exact raw replay,18,97.8319,93.6520,97.8319,93.6520
+Pump-plus-fan challenger,development,optimized validation,23,99.2462,97.2000,99.1443,96.8803
+Pump-plus-fan challenger,official,one locked historical transfer,18,97.5961,93.6695,97.5961,93.6695
+Augmentation + ECA update 31000,development,historical single model,23,93.1409,87.5426,92.5253,86.6526
+Augmentation + ECA update 31000,official,historical single model,18,91.7802,86.6325,91.7802,86.6325
