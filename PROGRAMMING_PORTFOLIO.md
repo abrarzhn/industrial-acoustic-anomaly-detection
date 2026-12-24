@@ -2,7 +2,7 @@
 
 Mohammad Abrar Zahin · KAIST B.S. Electrical Engineering and Business & Technology Management
 
-My programming work spans AI systems, embedded deployment, optical computing and statistical modelling. The projects below are drawn from my documented university coursework. This is a project summary; source code for the non-capstone assignments is not included in this repository.
+My programming work spans AI systems, embedded deployment, optical computing and statistical modelling. The projects below are drawn from my documented university coursework. Actual selected source code and verification notes for EdgeForm, computational imaging, VR projection, econometrics and TCAD are available in my [Engineering Programming Portfolio](https://github.com/abrarzhn/engineering-programming-portfolio). This page also summarizes additional coursework.
 
 ## Featured projects
 
