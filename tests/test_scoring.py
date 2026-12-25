@@ -6,7 +6,7 @@ import unittest
 
 import numpy as np
 
-from team9.artifact import write_export
+from anomaly_detection.artifact import write_export
 
 
 CFG = json.loads((Path(__file__).resolve().parents[1] / "config/pilot.json").read_text())
@@ -32,7 +32,7 @@ def export(root, split, clips, *, checkpoint="a" * 64):
 
 class PoolingTests(unittest.TestCase):
     def test_adjacency_changes_scan_but_preserves_marginal_pooling(self):
-        from team9.scoring import pool, scan_maxima
+        from anomaly_detection.scoring import pool, scan_maxima
 
         burst = [4, 4, 4, 4, 0, 0, 0, 0]
         spread = [4, 0, 4, 0, 4, 0, 4, 0]
@@ -46,12 +46,12 @@ class PoolingTests(unittest.TestCase):
         self.assertEqual(scan_maxima(spread), {1: 4, 2: 2, 4: 2, 8: 2})
 
     def test_short_sequence_omits_unavailable_durations(self):
-        from team9.scoring import scan_maxima
+        from anomaly_detection.scoring import scan_maxima
 
         self.assertEqual(scan_maxima([8, 0, 1]), {1: 8, 2: 4})
 
     def test_clip_keyed_shuffle_preserves_values_and_is_repeatable(self):
-        from team9.scoring import shuffle_errors
+        from anomaly_detection.scoring import shuffle_errors
 
         original = np.arange(16)
         a = shuffle_errors(original, "1" * 64)
@@ -64,7 +64,7 @@ class PoolingTests(unittest.TestCase):
 
 class CalibrationTests(unittest.TestCase):
     def test_c1_duration_and_c2_clip_calibration_are_distinct_and_monotone(self):
-        from team9.scoring import fit_calibration, score_export
+        from anomaly_detection.scoring import fit_calibration, score_export
 
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -84,7 +84,7 @@ class CalibrationTests(unittest.TestCase):
             self.assertEqual(high["mean_c2"], 2_000_000.0)
 
     def test_id_calibration_uses_logical_identity(self):
-        from team9.scoring import fit_calibration, score_export
+        from anomaly_detection.scoring import fit_calibration, score_export
 
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -103,7 +103,7 @@ class CalibrationTests(unittest.TestCase):
             self.assertEqual(low_id["multi_pooled_c2"], high_id["multi_pooled_c2"])
 
     def test_calibration_rejects_duplicate_wav_across_banks(self):
-        from team9.scoring import fit_calibration
+        from anomaly_detection.scoring import fit_calibration
 
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -113,7 +113,7 @@ class CalibrationTests(unittest.TestCase):
                 fit_calibration(c1, c2)
 
     def test_score_rejects_unknown_id_and_mismatched_checkpoint(self):
-        from team9.scoring import fit_calibration, score_export
+        from anomaly_detection.scoring import fit_calibration, score_export
 
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -129,7 +129,7 @@ class CalibrationTests(unittest.TestCase):
                 score_export(mismatch, calibration)
 
     def test_fixed_scan_rejects_clips_shorter_than_four_blocks(self):
-        from team9.scoring import fit_calibration, score_export
+        from anomaly_detection.scoring import fit_calibration, score_export
 
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -141,8 +141,8 @@ class CalibrationTests(unittest.TestCase):
                 score_export(short, calibration)
 
     def test_cli_writes_matrix_and_provenance(self):
-        from team9.scoring import main
-        from team9.splits import sha_file
+        from anomaly_detection.scoring import main
+        from anomaly_detection.splits import sha_file
 
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

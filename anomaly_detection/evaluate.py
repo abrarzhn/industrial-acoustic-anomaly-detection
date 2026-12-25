@@ -12,7 +12,7 @@ import numpy as np
 import sklearn
 from sklearn.metrics import roc_auc_score, roc_curve
 
-from team9.splits import sha_bytes, validate
+from anomaly_detection.splits import sha_bytes, validate
 
 
 BASELINE = "stgram"

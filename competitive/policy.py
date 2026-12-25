@@ -1,5 +1,5 @@
 """Bind a selected policy to the exact immutable candidate pool."""
-from team9.splits import sha_file
+from anomaly_detection.splits import sha_file
 
 def policy_guard(policy,pool,metadata):
  if policy.get('pool_npz_sha256')!=sha_file(pool/'pool.npz') or policy.get('pool_metadata_sha256')!=sha_file(pool/'metadata.json'):raise ValueError('Selected policy belongs to a different/changed pool')

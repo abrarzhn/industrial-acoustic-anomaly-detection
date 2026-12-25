@@ -10,7 +10,7 @@ from pathlib import Path
 import numpy as np
 from sklearn.metrics import roc_auc_score
 
-from team9 import evaluate
+from anomaly_detection import evaluate
 
 
 def label_row(machine_type, machine_id, label, i):
@@ -199,7 +199,7 @@ class CliTests(unittest.TestCase):
                 labels, scores, baseline = write_inputs(directory, self.labels, model_rows)
                 out = directory / "results"
                 cmd = [
-                    sys.executable, "-m", "team9.evaluate", "--labels", str(labels),
+                    sys.executable, "-m", "anomaly_detection.evaluate", "--labels", str(labels),
                     "--scores", str(scores), "--baseline", str(baseline), "--out", str(out),
                     "--bootstrap", "2",
                 ]

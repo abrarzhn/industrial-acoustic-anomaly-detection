@@ -3,7 +3,7 @@ import argparse,csv,json,time
 from pathlib import Path
 import numpy as np
 import soundfile as sf
-from team9.splits import sha_file
+from anomaly_detection.splits import sha_file
 
 def describe(w,sr=16000):
  x=np.asarray(w,dtype=np.float64)

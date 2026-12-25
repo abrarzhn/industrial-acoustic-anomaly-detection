@@ -5,7 +5,7 @@ import re
 from pathlib import Path
 
 from competitive.policy import policy_guard
-from team9.splits import sha_file
+from anomaly_detection.splits import sha_file
 
 
 def resolve_case(root, reference):

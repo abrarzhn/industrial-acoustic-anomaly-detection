@@ -8,7 +8,7 @@ import math
 from pathlib import Path
 
 import numpy as np
-from team9.splits import read_locked,sha_file
+from anomaly_detection.splits import read_locked,sha_file
 
 def index(path,key):
     result={}

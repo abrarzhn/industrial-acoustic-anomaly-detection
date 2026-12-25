@@ -12,7 +12,8 @@ My programming work spans AI systems, embedded deployment, optical computing and
 | EdgeForm: on-device exercise analysis (EE416) | Developed and deployed the core vision pipeline on RUBIK Pi 3, implemented exercise analysis and evaluated model performance on the device. | Python, ONNX, TensorFlow Lite, Qualcomm AI tools |
 | Computational imaging and AR/VR (EE405) | Implemented ray and Fourier optics simulations, inverse and Wiener reconstruction, GPU-based U-Net training, VR lens distortion correction and stereoscopic 3D rendering. | Python, NumPy, PyTorch, Matplotlib, Jupyter |
 | Education and wage panel analysis (BTM301) | Cleaned and analysed 15,766 person-year observations from US survey data. Estimated pooled OLS and within-person models, compared estimates, and evaluated statistical uncertainty. | pandas, NumPy, statsmodels, SciPy, Matplotlib |
-| Consumer credit modelling (BTM201) | Analysed 9,000 credit card accounts using regression and limited-dependent-variable models including logit, probit and Poisson; interpreted results for business decisions. | Python |
+| [Credit-account modelling (BTM201)](https://github.com/abrarzhn/engineering-programming-portfolio/tree/main/econometrics/credit-models) | Analysed 9,000 credit-card accounts using linear-probability, Logit, Probit, Heckman and Tobit models. | Python, statsmodels, SciPy |
+| [Qualcomm HTP inference benchmarking](https://github.com/abrarzhn/engineering-programming-portfolio/tree/main/hardware-benchmark) | Compiled quantized models and verified physical board execution, profiling, accuracy and artifact provenance. | Python, Bash, QAIRT, NumPy |
 | 28 nm NMOS process and device simulation (EE463) | Scripted fabrication and electrical behaviour, including mesh, doping, materials, process steps and voltage sweeps; examined threshold voltage, on-current and leakage. | Silvaco TCAD, DeckBuild, ATHENA, ATLAS |
 
 ## Additional programming experience

@@ -1,6 +1,6 @@
 import json,tempfile,unittest
 from pathlib import Path
-from team9.splits import sha_file
+from anomaly_detection.splits import sha_file
 
 class PolicyBindingTests(unittest.TestCase):
  def test_reordered_or_different_pool_cannot_reuse_selection_indices(self):
