@@ -72,7 +72,7 @@ python -m unittest discover -s tests -v
 python -m unittest discover -s competitive -p 'test_*.py' -v
 ```
 
-These 24 CPU checks passed during preparation of this public portfolio. The optional audio and neural-network examples require compatible PyTorch, TorchAudio and SoundFile installations; their tests are included but were not rerun in the portfolio preparation environment. After installing those packages, use `python -m unittest discover -s advanced_research -p 'test_*.py' -v`.
+The original 24 scoring/evaluation tests passed during preparation of this public portfolio. The expanded portable suite additionally tests acoustic features and the new waveform example. The optional audio and neural-network examples require compatible PyTorch and SoundFile installations; those tests are included but were not rerun in the portable preparation environment. After installing those packages, use `python -m unittest discover -s advanced_research -p 'test_*.py' -v`.
 
 Exact reconstruction of the reported benchmark scores requires the original authorized data, frozen encoder/checkpoint assets, normal reference banks and inference manifests. The source excerpts and aggregate results here do not alone reproduce the complete system.
 

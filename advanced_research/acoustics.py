@@ -2,12 +2,11 @@
 import argparse,csv,json,time
 from pathlib import Path
 import numpy as np
-import soundfile as sf
 from anomaly_detection.splits import sha_file
 
 def describe(w,sr=16000):
  x=np.asarray(w,dtype=np.float64)
- if x.ndim!=1 or len(x)<1024 or sr!=16000 or not np.isfinite(x).all():raise ValueError('Expected finite mono16k waveform')
+ if x.ndim!=1 or len(x)<1536 or sr!=16000 or not np.isfinite(x).all():raise ValueError('Expected finite mono16k waveform with at least 1536 samples')
  rms=float(np.sqrt(np.mean(x*x)));frames=np.lib.stride_tricks.sliding_window_view(x,1024)[::512]
  power=np.abs(np.fft.rfft(frames*np.hanning(1024),axis=1))**2
  ps=power.mean(0);p=(ps+1e-30)/(ps.sum()+len(ps)*1e-30)
@@ -30,6 +29,7 @@ def write_csv(path,rows):
   writer=csv.DictWriter(f,fieldnames=list(rows[0]));writer.writeheader();writer.writerows(rows)
 
 def run(a):
+ import soundfile as sf
  started=time.monotonic();s=json.loads(a.partition.read_text());a.out.mkdir(parents=True,exist_ok=False)
  if sha_file(a.partition)!='8dcbeea9790679ee2f1229a1b5d38477646bf987a9d71313afd6747bb2692017':raise ValueError('Partition changed')
  rows=[]
