@@ -1,5 +1,7 @@
 # Industrial Acoustic Anomaly Detection
 
+[![Portable verification](https://github.com/abrarzhn/industrial-acoustic-anomaly-detection/actions/workflows/verify.yml/badge.svg)](https://github.com/abrarzhn/industrial-acoustic-anomaly-detection/actions/workflows/verify.yml)
+
 **Normal-only machine learning for predictive maintenance · KAIST AI capstone, 2026**
 
 Mohammad Abrar Zahin | Electrical Engineering & Business and Technology Management
@@ -67,7 +69,7 @@ python -m pip install -r requirements.txt
 python scripts/verify.py
 ```
 
-**24 regression tests passed** in the portfolio verification environment. To run just the [illustration](scripts/demo.py):
+**24 regression tests passed** locally and in GitHub Actions. To run just the [illustration](scripts/demo.py):
 
 ```bash
 python scripts/demo.py
