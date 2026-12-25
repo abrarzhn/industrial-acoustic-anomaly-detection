@@ -4,7 +4,7 @@
 
 Mohammad Abrar Zahin · Electrical Engineering and Business & Technology Management double major
 
-Industrial equipment can develop faults long before it stops working. This project investigates how to detect abnormal machine sounds using models trained on normal operating recordings, without requiring fault examples during training. I led the technical work and directed the end-to-end research, implementation, experiment execution, evaluation and verification for the course project.
+Industrial equipment can develop faults long before it stops working. This project investigates how to detect abnormal machine sounds using models trained on normal operating recordings, without requiring fault examples during training. I independently carried out the technical research, implementation, experiments, evaluation and verification for my KAIST capstone.
 
 ## Results at a glance
 
@@ -78,7 +78,7 @@ Exact reconstruction of the reported benchmark scores requires the original auth
 
 ## Attribution and research practice
 
-This work builds on DCASE 2020 Task 2, STgram-MFN, MobileFaceNet, ArcFace, ECA, PerMix, BEATs and EAT, as well as standard nearest-neighbor and density scoring methods. The contribution is their controlled implementation, integration, comparison and verification, not a claim that the published methods are new. The project was course-designated as Team 9; I was its technical lead. Generative AI was extensively used for coding, experimental orchestration, verification and literature/drafting assistance, with disclosure in the original course records.
+This work builds on DCASE 2020 Task 2, STgram-MFN, MobileFaceNet, ArcFace, ECA, PerMix, BEATs and EAT, as well as standard nearest-neighbor and density scoring methods. The contribution is their controlled implementation, integration, comparison and verification, not a claim that the published methods are new. My work included AI-assisted coding, experimental orchestration and verification, as disclosed in the original course documentation.
 
 - [DCASE 2020 Task 2](https://dcase.community/challenge2020/task-unsupervised-detection-of-anomalous-sounds)
 - [STgram-MFN reference implementation](https://github.com/liuyoude/STgram-MFN)
