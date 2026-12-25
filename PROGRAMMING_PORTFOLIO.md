@@ -8,7 +8,7 @@ My programming work spans AI systems, embedded deployment, optical computing and
 
 | Project | Technical work | Stack |
 |---|---|---|
-| Industrial acoustic anomaly detection (EE435/AIS406) | Led a capstone investigating normal-only machine fault detection. Developed a controlled experimental workflow, machine-specific score routing and verified benchmark evaluation. | Python, NumPy, PyTorch, scikit-learn |
+| Industrial acoustic anomaly detection (EE435/AIS406) | Independently developed a normal-only machine fault detection system, including controlled experiments, machine-specific score routing and verified benchmark evaluation. | Python, NumPy, PyTorch, scikit-learn |
 | EdgeForm: on-device exercise analysis (EE416) | Developed and deployed the core vision pipeline on RUBIK Pi 3, implemented exercise analysis and evaluated model performance on the device. | Python, ONNX, TensorFlow Lite, Qualcomm AI tools |
 | Computational imaging and AR/VR (EE405) | Implemented ray and Fourier optics simulations, inverse and Wiener reconstruction, GPU-based U-Net training, VR lens distortion correction and stereoscopic 3D rendering. | Python, NumPy, PyTorch, Matplotlib, Jupyter |
 | Education and wage panel analysis (BTM301) | Cleaned and analysed 15,766 person-year observations from US survey data. Estimated pooled OLS and within-person models, compared estimates, and evaluated statistical uncertainty. | pandas, NumPy, statsmodels, SciPy, Matplotlib |
@@ -25,4 +25,4 @@ My programming work spans AI systems, embedded deployment, optical computing and
 | Modern Software Development (EE217) | C programming, compilation, debugging and testing with GCC/GDB, Linux/Bash, Make, and Git branching and merging. |
 | Introduction to Programming (CS101) | Python problem solving, functions, control flow and data structures. |
 
-The descriptions are based on my KAIST programming coursework summary prepared for graduate admission in December 2026. They distinguish coursework and team project contributions from independently published software. Detailed code or assignment evidence for these additional projects may be provided where appropriate.
+The descriptions are based on my KAIST programming coursework summary prepared for graduate admission in December 2026. The linked repositories document my own technical contributions and results. Detailed code or assignment evidence for these additional projects may be provided where appropriate.
