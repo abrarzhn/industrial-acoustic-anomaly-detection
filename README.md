@@ -51,12 +51,12 @@ My central design decision was to use complementary representations and machine-
 
 | Module | What it does |
 |---|---|
-| [Model and training pipeline](anomaly_detection/) | Masked CNN, features, training, export and temporal scoring |
+| [Model and training pipeline](anomaly_detection/train.py) | Masked CNN, features, training, export and temporal scoring |
 | [Normal-reference scoring](competitive/scoring.py) | Nearest-neighbour, shrinkage Gaussian and density scores |
 | [Frozen policy checks](competitive/policy.py) | Hash verification and policy integrity |
 | [Mixture supervision](advanced_research/losses.py) | Mixture-supervised learning objectives |
 | [Evaluation and leakage safeguards](anomaly_detection/evaluate.py) | AUC/pAUC, joins and independent checks |
-| [Test suite](tests/) | Synthetic evaluation, calibration and controlled temporal cases |
+| [Test suite](tests/test_evaluate.py) | Synthetic evaluation, calibration and controlled temporal cases |
 
 ## Run the code
 
